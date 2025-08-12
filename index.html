@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Title</title>
+    <style>
+        .pdf-container {
+            width: 80%; margin:auto;
+            border: 1px solid #ccc;
+            overflow: hidden;
+        }
+
+        .page2 {
+            position: relative; /* important for absolute positioning inside */
+            padding-left: 0px; /* space for audio button */
+            margin-bottom: 0px; 
+        }
+
+        .audio-btn {
+            position: absolute;
+            left: 650px;
+            top: 300px;
+            width: 200px;
+            height: 40px; 
+        }
+		
+		
+		.audio-btn2 {
+            position: absolute;
+            left: 650px;
+            top: 550px;
+            width: 200px;
+            height: 40px; 
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align:center;">Welcome to Ramlila Book PDF</h1>
+
+    <div class="pdf-container">
+        <img src="image1.jpg" alt="Description of image" width="100%">
+
+        <div class="page2">
+            <!-- Audio button at start of page2 -->
+            <audio class="audio-btn" controls>
+                <source class="song1" src="test.aac" type="audio/aac">
+			</audio>
+			
+			
+			<audio class="audio-btn2" controls>
+                <source class="song1" src="test.aac" type="audio/aac">
+			 </audio>
+
+            <img src="image2.jpg" alt="Description of image" width="100%">
+        </div>
+
+        <img src="image3.jpg" alt="Description of image" width="100%">
+        <img src="image4.jpg" alt="Description of image" width="100%">
+        <img src="image5.jpg" alt="Description of image" width="100%">
+    </div>
+</body>
+</html>
